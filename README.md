@@ -13,7 +13,7 @@
 
 [🇬🇧 English Version](README.en.md)
 
-> 数据抓取时间：2026-12-10 · Star 数由 GitHub Actions 每日自动更新，按热门度排序。
+> 数据抓取时间：2026-12-11 · Star 数由 GitHub Actions 每日自动更新，按热门度排序。
 
 </div>
 
@@ -42,7 +42,7 @@
 
 | 仓库 | Star | 说明 |
 | --- | --- | --- |
-| [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | ⭐ 61.2k | 🟢 入门 · **《深入理解 AI Agent：设计原理与工程实践》**（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码。目前最热的中文 Agent 书籍 |
+| [bojieli/ai-agent-book](https://github.com/bojieli/ai-agent-book) | ⭐ 61.3k | 🟢 入门 · **《深入理解 AI Agent：设计原理与工程实践》**（李博杰 著）开源主仓库：全书正文、编译版 PDF 与按章配套代码。目前最热的中文 Agent 书籍 |
 | [alchaincyf/hermes-agent-orange-book](https://github.com/alchaincyf/hermes-agent-orange-book) | ⭐ 5.1k | 🟢 入门 · **Hermes Agent 从入门到精通 · 橙皮书系列**：Nous Research 开源 AI Agent 框架实战指南 |
 | [lintsinghua/claude-code-book](https://github.com/lintsinghua/claude-code-book) | ⭐ 4.4k | 🟡 进阶 · **《御舆：解码 Agent Harness》**：42 万字拆解 AI Agent 的 Harness 骨架，15 章从对话循环到构建你自己的 Agent Harness |
 
@@ -92,11 +92,11 @@
 
 | 仓库 | Star | 说明 |
 | --- | --- | --- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 320.4k | 🟡 进阶 · **ECC: Agent Harness 性能优化系统**：Skills / Instincts / Memory / Security，服务 Claude Code、Codex、OpenCode 等 |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 292.8k | 🟡 进阶 · **DeepSeek Harness**：「万物皆插件」的官方开源 Agent Harness，上线两周即破 20 万 Star |
-| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ⭐ 86.3k | 🟡 进阶 · **Deer Flow（字节跳动）**：开源长周期 SuperAgent Harness，研究 / 编码 / 创作一体，沙箱 + 记忆 + 工具 + 子 Agent |
-| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | ⭐ 81.5k | 🟢 入门 · **learn-claude-code**：从 0 到 1 手写一个 nano Claude Code 式 Agent Harness（Bash is all you need） |
-| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | ⭐ 71.4k | 🟡 进阶 · **omo/lazycodex**：面向复杂代码库的编码 Agent Harness，专为 Codex / OpenCode 打造 |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 321.0k | 🟡 进阶 · **ECC: Agent Harness 性能优化系统**：Skills / Instincts / Memory / Security，服务 Claude Code、Codex、OpenCode 等 |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 293.3k | 🟡 进阶 · **DeepSeek Harness**：「万物皆插件」的官方开源 Agent Harness，上线两周即破 20 万 Star |
+| [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ⭐ 86.4k | 🟡 进阶 · **Deer Flow（字节跳动）**：开源长周期 SuperAgent Harness，研究 / 编码 / 创作一体，沙箱 + 记忆 + 工具 + 子 Agent |
+| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | ⭐ 81.6k | 🟢 入门 · **learn-claude-code**：从 0 到 1 手写一个 nano Claude Code 式 Agent Harness（Bash is all you need） |
+| [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | ⭐ 71.5k | 🟡 进阶 · **omo/lazycodex**：面向复杂代码库的编码 Agent Harness，专为 Codex / OpenCode 打造 |
 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ⭐ 48.3k | 🟢 入门 · **CowAgent**：开源超级 AI 助手 + Agent Harness，自主规划任务、调用工具与技能、记忆自进化（原 chatgpt-on-wechat） |
 | [wshobson/agents](https://github.com/wshobson/agents) | ⭐ 43.4k | 🟡 进阶 · **Multi-harness 插件市场**：Claude Code / Codex / Cursor / OpenCode 通用插件市场 |
 | [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | ⭐ 31.9k | 🟡 进阶 · **Deep Agents**：LangChain 官方「全家桶」Agent Harness（batteries-included） |
@@ -109,7 +109,7 @@
 
 | 仓库 | Star | 说明 |
 | --- | --- | --- |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 213.6k | 🟢 入门 · **n8n**：开源工作流自动化平台（fair-code），原生 AI Agent 能力，可视化编排 Agent 流程 |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 213.8k | 🟢 入门 · **n8n**：开源工作流自动化平台（fair-code），原生 AI Agent 能力，可视化编排 Agent 流程 |
 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 188.4k | 🟡 进阶 · **AutoGPT**：自主 AI Agent 先驱项目，人人都能用的通用 Agent 平台 |
 | [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 162.8k | 🟢 入门 · **Dify**：开源 LLM 应用开发平台，可视化构建 Agentic 工作流与 RAG 流水线 |
 | [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 150.6k | 🟡 进阶 · **LangChain**：Agent 工程平台，最流行的 LLM 应用开发框架（Python/JS） |
@@ -119,13 +119,13 @@
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | ⭐ 53.2k | 🟡 进阶 · **LlamaIndex**：领先的文档 Agent 与 RAG 平台，连接数据与 LLM |
 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ⭐ 46.1k | 🔴 深度 · **LangGraph**：用状态图构建弹性 Agent 的低层编排框架（LangChain 出品） |
 | [stanford-oval/storm](https://github.com/stanford-oval/storm) | ⭐ 32.0k | 🟡 进阶 · **STORM**（斯坦福）：LLM 知识策展系统，多智能体协同撰写研究报告 |
-| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | ⭐ 31.1k | 🟢 入门 · **OpenAI Agents SDK**：轻量强大的多 Agent 工作流框架（官方） |
-| [huggingface/smolagents](https://github.com/huggingface/smolagents) | ⭐ 30.7k | 🟢 入门 · **smolagents**（Hugging Face）：极简 Agent 库——代码即行动（code-first） |
+| [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | ⭐ 31.2k | 🟢 入门 · **OpenAI Agents SDK**：轻量强大的多 Agent 工作流框架（官方） |
+| [huggingface/smolagents](https://github.com/huggingface/smolagents) | ⭐ 30.8k | 🟢 入门 · **smolagents**（Hugging Face）：极简 Agent 库——代码即行动（code-first） |
 | [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | ⭐ 27.2k | 🟡 进阶 · **Haystack**（deepset）：开源 AI 编排框架，RAG 与 Agent 生产级管道 |
 | [google/adk-python](https://github.com/google/adk-python) | ⭐ 22.6k | 🟡 进阶 · **Agent Development Kit**（Google）：code-first 的 Agent 构建工具包 |
 | [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | ⭐ 21.6k | 🟢 入门 · **Pydantic AI**：以类型安全的方式构建 Agent（Pydantic 官方） |
 | [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | ⭐ 17.3k | 🟢 入门 · **Qwen-Agent**（通义千问）：Qwen 大模型上的 Agent 框架与应用 |
-| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | ⭐ 268 | 🟡 进阶 · **Agent Framework**（微软）：构建、编排与部署生产级 Agent |
+| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | ⭐ 283 | 🟡 进阶 · **Agent Framework**（微软）：构建、编排与部署生产级 Agent |
 
 ---
 
