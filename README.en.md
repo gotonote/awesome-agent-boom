@@ -13,7 +13,7 @@
 
 [🇨🇳 中文版](README.md)
 
-> Data fetched: 2026-12-16 · Star counts are auto-updated daily by GitHub Actions, sorted by popularity.
+> Data fetched: 2026-12-17 · Star counts are auto-updated daily by GitHub Actions, sorted by popularity.
 
 </div>
 
@@ -54,7 +54,7 @@
 | [ed-donner/agents](https://github.com/ed-donner/agents) | ⭐ 6.8k | 🟡 Intermediate · **Complete Agentic AI Engineering** — repo for Ed Donner's complete agentic-AI engineering course. |
 | [decodingai-magazine/second-brain-ai-assistant-course](https://github.com/decodingai-magazine/second-brain-ai-assistant-course) | ⭐ 3.2k | 🟢 Beginner · **Second Brain AI Assistant Course** — build your own AI assistant with LLMs & agents. |
 | [wquguru/harness-books](https://github.com/wquguru/harness-books) | ⭐ 3.3k | 🟡 Intermediate · **Harness Engineering in two volumes** — the design philosophy behind Claude Code & Codex (constraints, query loops, etc.). |
-| [emarco177/langchain-course](https://github.com/emarco177/langchain-course) | ⭐ 1.8k | 🟢 Beginner · **LangChain Course** — project-based course for developing AI agents (by a LangChain instructor). |
+| [emarco177/langchain-course](https://github.com/emarco177/langchain-course) | ⭐ 1.9k | 🟢 Beginner · **LangChain Course** — project-based course for developing AI agents (by a LangChain instructor). |
 | [neural-maze/realtime-phone-agents-course](https://github.com/neural-maze/realtime-phone-agents-course) | ⭐ 1.1k | 🟡 Intermediate · **Realtime Phone Agents Course** — low-latency realtime AI voice agents with FastRTC. |
 
 ## <a id="commercial-code"></a>3. Code Repos for Commercial Books
@@ -73,7 +73,7 @@
 | [luo-junyu/Awesome-Agent-Papers](https://github.com/luo-junyu/Awesome-Agent-Papers) | ⭐ 2.9k | 🔴 Advanced · LLM agent survey: methodologies, applications & challenges (continuously updated). |
 | [weitianxin/Awesome-Agentic-Reasoning](https://github.com/weitianxin/Awesome-Agentic-Reasoning) | ⭐ 1.4k | 🔴 Advanced · Resource list built on the *Agentic Reasoning for LLMs* survey. |
 | [Picrew/awesome-agent-harness](https://github.com/Picrew/awesome-agent-harness) | ⭐ 2.0k | 🟡 Intermediate · **awesome-agent-harness** — curated Agent Harness engineering resources. |
-| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | ⭐ 26.7k | 🟡 Intermediate · **DeepSeek Harness plugin list** — a curated directory of the dsh plugin ecosystem (awesome-style). |
+| [awesome-dsh-plugin/awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | ⭐ 26.8k | 🟡 Intermediate · **DeepSeek Harness plugin list** — a curated directory of the dsh plugin ecosystem (awesome-style). |
 
 ## <a id="agent-rules"></a>5. Agent Rules / Coding-Agent Skill Sets
 
@@ -92,10 +92,10 @@
 
 | Repo | Stars | Description |
 | --- | --- | --- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 323.7k | 🟡 Intermediate · **ECC: Agent Harness performance optimization system** — Skills / Instincts / Memory / Security for Claude Code, Codex, OpenCode & more. |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 295.8k | 🟡 Intermediate · **DeepSeek Harness** — "Everything is a Plugin": the official open-source agent harness, 200k+ stars within two weeks. |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | ⭐ 323.9k | 🟡 Intermediate · **ECC: Agent Harness performance optimization system** — Skills / Instincts / Memory / Security for Claude Code, Codex, OpenCode & more. |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | ⭐ 296.1k | 🟡 Intermediate · **DeepSeek Harness** — "Everything is a Plugin": the official open-source agent harness, 200k+ stars within two weeks. |
 | [bytedance/deer-flow](https://github.com/bytedance/deer-flow) | ⭐ 86.5k | 🟡 Intermediate · **Deer Flow (ByteDance)** — open-source long-horizon SuperAgent harness: research, code & create, with sandboxes, memory, tools & subagents. |
-| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | ⭐ 81.7k | 🟢 Beginner · **learn-claude-code** — build a nano Claude-Code-style agent harness from 0 to 1 ("Bash is all you need"). |
+| [shareAI-lab/learn-claude-code](https://github.com/shareAI-lab/learn-claude-code) | ⭐ 81.8k | 🟢 Beginner · **learn-claude-code** — build a nano Claude-Code-style agent harness from 0 to 1 ("Bash is all you need"). |
 | [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) | ⭐ 71.5k | 🟡 Intermediate · **omo/lazycodex** — agent harness for complex codebases, built for Codex / OpenCode. |
 | [zhayujie/CowAgent](https://github.com/zhayujie/CowAgent) | ⭐ 48.4k | 🟢 Beginner · **CowAgent** — open-source super AI assistant + agent harness with planning, tools/skills and self-evolving memory (formerly chatgpt-on-wechat). |
 | [wshobson/agents](https://github.com/wshobson/agents) | ⭐ 43.8k | 🟡 Intermediate · **Multi-harness plugin marketplace** — plugins for Claude Code / Codex / Cursor / OpenCode. |
@@ -109,23 +109,23 @@
 
 | Repo | Stars | Description |
 | --- | --- | --- |
-| [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 214.3k | 🟢 Beginner · **n8n** — fair-code workflow automation platform with native AI agents; build agent flows visually. |
+| [n8n-io/n8n](https://github.com/n8n-io/n8n) | ⭐ 214.4k | 🟢 Beginner · **n8n** — fair-code workflow automation platform with native AI agents; build agent flows visually. |
 | [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) | ⭐ 188.5k | 🟡 Intermediate · **AutoGPT** — the pioneering autonomous agent platform, accessible AI for everyone. |
-| [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 163.1k | 🟢 Beginner · **Dify** — open-source LLM app platform; visually build agentic workflows & RAG pipelines. |
-| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 150.8k | 🟡 Intermediate · **LangChain** — the agent-engineering platform; the most popular LLM framework (Python/JS). |
+| [langgenius/dify](https://github.com/langgenius/dify) | ⭐ 163.2k | 🟢 Beginner · **Dify** — open-source LLM app platform; visually build agentic workflows & RAG pipelines. |
+| [langchain-ai/langchain](https://github.com/langchain-ai/langchain) | ⭐ 150.9k | 🟡 Intermediate · **LangChain** — the agent-engineering platform; the most popular LLM framework (Python/JS). |
 | [microsoft/autogen](https://github.com/microsoft/autogen) | ⭐ 62.0k | 🟡 Intermediate · **AutoGen (Microsoft)** — programming framework for agentic AI; multi-agent conversation & orchestration. |
-| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | ⭐ 61.9k | 🟢 Beginner · **CrewAI** — role-playing multi-agent framework: roles + tasks + tools out of the box. |
+| [crewAIInc/crewAI](https://github.com/crewAIInc/crewAI) | ⭐ 62.0k | 🟢 Beginner · **CrewAI** — role-playing multi-agent framework: roles + tasks + tools out of the box. |
 | [FlowiseAI/Flowise](https://github.com/FlowiseAI/Flowise) | ⭐ 55.6k | 🟢 Beginner · **Flowise** — drag & drop visual builder for AI agents & workflows (open source). |
 | [run-llama/llama_index](https://github.com/run-llama/llama_index) | ⭐ 53.3k | 🟡 Intermediate · **LlamaIndex** — the leading document-agent & RAG platform connecting data to LLMs. |
 | [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph) | ⭐ 46.4k | 🔴 Advanced · **LangGraph** — low-level orchestration for resilient agents via state graphs (by LangChain). |
 | [stanford-oval/storm](https://github.com/stanford-oval/storm) | ⭐ 32.1k | 🟡 Intermediate · **STORM (Stanford)** — LLM knowledge-curation system; multi-agent research report writing. |
 | [openai/openai-agents-python](https://github.com/openai/openai-agents-python) | ⭐ 31.3k | 🟢 Beginner · **OpenAI Agents SDK** — lightweight, powerful multi-agent workflow framework (official). |
-| [huggingface/smolagents](https://github.com/huggingface/smolagents) | ⭐ 30.8k | 🟢 Beginner · **smolagents (Hugging Face)** — a barebones code-first agent library. |
-| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | ⭐ 27.2k | 🟡 Intermediate · **Haystack (deepset)** — open-source AI orchestration for production RAG & agent pipelines. |
+| [huggingface/smolagents](https://github.com/huggingface/smolagents) | ⭐ 30.9k | 🟢 Beginner · **smolagents (Hugging Face)** — a barebones code-first agent library. |
+| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | ⭐ 27.3k | 🟡 Intermediate · **Haystack (deepset)** — open-source AI orchestration for production RAG & agent pipelines. |
 | [google/adk-python](https://github.com/google/adk-python) | ⭐ 22.7k | 🟡 Intermediate · **Agent Development Kit (Google)** — code-first Python toolkit for building agents. |
 | [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | ⭐ 21.7k | 🟢 Beginner · **Pydantic AI** — build agents type-safely, the Python way (from the Pydantic team). |
 | [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | ⭐ 17.3k | 🟢 Beginner · **Qwen-Agent** — agent framework & apps built on Qwen (Alibaba). |
-| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | ⭐ 372 | 🟡 Intermediate · **Agent Framework (Microsoft)** — build, orchestrate & deploy production agents. |
+| [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | ⭐ 383 | 🟡 Intermediate · **Agent Framework (Microsoft)** — build, orchestrate & deploy production agents. |
 
 ---
 
