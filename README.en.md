@@ -126,6 +126,7 @@
 | [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | ⭐ 22.0k | 🟢 Beginner · **Pydantic AI** — build agents type-safely, the Python way (from the Pydantic team). |
 | [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | ⭐ 17.4k | 🟢 Beginner · **Qwen-Agent** — agent framework & apps built on Qwen (Alibaba). |
 | [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | ⭐ 512 | 🟡 Intermediate · **Agent Framework (Microsoft)** — build, orchestrate & deploy production agents. |
+| [orbi-build/orbi](https://github.com/orbi-build/orbi) | ⭐ 0 | 🟡 Intermediate · **Orbi** — open-source (AGPL-3.0) GitHub delivery system: label an Issue ai-ready; an agent implements, tests, and opens a PR for independent review and merge. |
 
 ---
 
