@@ -102,6 +102,7 @@
 | [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | ⭐ 32.3k | 🟡 进阶 · **Deep Agents**：LangChain 官方「全家桶」Agent Harness（batteries-included） |
 | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | ⭐ 38.3k | 🟢 入门 · **DSH Desktop**：DeepSeek Harness 插件生态的现代化桌面端，「桌面本身也是插件」 |
 | [visa/visa-vulnerability-agentic-harness](https://github.com/visa/visa-vulnerability-agentic-harness) | ⭐ 3.3k | 🟡 进阶 · **Visa Vulnerability Agentic Harness**：Visa 开源漏洞挖掘 Agent Harness |
+| [AL-Global-Org/martllm-mcp-local](https://github.com/AL-Global-Org/martllm-mcp-local) | ⭐ 0 | 🟢 入门 · **MartLLM MCP（本地）**：在本地跑的 MCP 服务器，按价挑选图像 / 视频 / 音乐 / 语音模型，先报价再用 `max_cost` 上限扣费，源码 MIT。 |
 
 ---
 

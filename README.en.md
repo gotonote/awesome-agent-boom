@@ -102,6 +102,7 @@
 | [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | ⭐ 32.3k | 🟡 Intermediate · **Deep Agents** — the batteries-included agent harness from LangChain. |
 | [anywhere-labs/dsh-desktop](https://github.com/anywhere-labs/dsh-desktop) | ⭐ 38.3k | 🟢 Beginner · **DSH Desktop** — a modern desktop client for the DeepSeek Harness plugin ecosystem ("the desktop is itself a plugin"). |
 | [visa/visa-vulnerability-agentic-harness](https://github.com/visa/visa-vulnerability-agentic-harness) | ⭐ 3.3k | 🟡 Intermediate · **Visa Vulnerability Agentic Harness** — open-source vulnerability-hunting agent harness from Visa. |
+| [AL-Global-Org/martllm-mcp-local](https://github.com/AL-Global-Org/martllm-mcp-local) | ⭐ 0 | 🟢 Beginner · **MartLLM MCP (local)** — a local MCP server that picks picture / video / music / speech models by price, quotes first and caps each job with `max_cost`; MIT source. |
 
 ---
 
