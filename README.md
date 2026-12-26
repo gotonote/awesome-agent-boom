@@ -126,6 +126,7 @@
 | [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) | ⭐ 22.0k | 🟢 入门 · **Pydantic AI**：以类型安全的方式构建 Agent（Pydantic 官方） |
 | [QwenLM/Qwen-Agent](https://github.com/QwenLM/Qwen-Agent) | ⭐ 17.4k | 🟢 入门 · **Qwen-Agent**（通义千问）：Qwen 大模型上的 Agent 框架与应用 |
 | [microsoft/agent-framework](https://github.com/microsoft/agent-framework) | ⭐ 512 | 🟡 进阶 · **Agent Framework**（微软）：构建、编排与部署生产级 Agent |
+| [orbi-build/orbi](https://github.com/orbi-build/orbi) | ⭐ 0 | 🟡 进阶 · **Orbi**：开源 GitHub 软件交付系统（AGPL-3.0）——Issue 打 ai-ready 标签，Agent 自动实现、测试、开 PR 并经独立审查合并 |
 
 ---
 
